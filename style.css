@@ -1,0 +1,89 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: radial-gradient(circle at top, #1a1a2e, #0f0f1a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+}
+
+.device {
+    width: min(500px, 100%);
+    background: #16162a;
+    border: 2px solid #2a2a4a;
+    border-radius: 24px;
+    padding: 22px;
+    box-shadow: 0 0 40px rgba(0, 255, 200, 0.12);
+}
+
+h1 { font-size: 18px; text-align: center; }
+.subtitle { font-size: 12px; color: #7a7a9a; text-align: center; margin-bottom: 14px; }
+
+.screen {
+    background: #0a0a12;
+    border: 1px solid #2a2a4a;
+    border-radius: 14px;
+    padding: 8px;
+    margin-bottom: 14px;
+}
+canvas { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+.controls {
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+    color: #9aa0c7;
+    margin-bottom: 14px;
+}
+.controls label { display: flex; align-items: center; gap: 8px; }
+.controls input[type="range"] { flex: 1; accent-color: #00d2ff; }
+.controls select {
+    flex: 1;
+    padding: 6px;
+    background: #0a0a12;
+    color: #00ffcc;
+    border: 1px solid #2a2a4a;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #00d2ff, #3a7bd5);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+button:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0, 210, 255, 0.4); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+#status { text-align: center; font-size: 14px; color: #00ffcc; margin: 12px 0; min-height: 20px; }
+
+.result-box, .explain-box {
+    background: #0a0a12;
+    border: 1px solid #2a2a4a;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 12px;
+    font-size: 14px;
+}
+.result-box h2, .explain-box h3 { font-size: 14px; color: #00d2ff; margin-bottom: 8px; }
+
+#resultList { list-style: none; }
+#resultList li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dashed #2a2a4a;
+}
+#resultList li:last-child { border-bottom: none; }
+
+.explain-box p { color: #9aa0c7; line-height: 1.6; }

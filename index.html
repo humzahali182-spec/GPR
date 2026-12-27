@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كاشف باطن الأرض - محاكي فيزيائي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="device">
+        <header>
+            <h1>🛰️ كاشف باطن الأرض — GPR محاكي</h1>
+            <p class="subtitle">فيزياء + احتماليات (تعليمي)</p>
+        </header>
+
+        <!-- رسم الإشارة -->
+        <div class="screen">
+            <canvas id="radar" width="460" height="280"></canvas>
+        </div>
+
+        <!-- إعدادات -->
+        <div class="controls">
+            <label>نوع التربة:
+                <select id="soilType">
+                    <option value="0.10">رملية جافة (~0.10 م/ns)</option>
+                    <option value="0.06">طينية (~0.06 م/ns)</option>
+                    <option value="0.13">صخرية (~0.13 م/ns)</option>
+                    <option value="0.05">مالحة/رطبة (~0.05 م/ns)</option>
+                </select>
+            </label>
+
+            <label>العمق الأقصى:
+                <input type="range" id="depthRange" min="5" max="30" value="30">
+                <span id="depthValue">30</span> م
+            </label>
+
+            <label>الرطوبة:
+                <input type="range" id="moisture" min="0" max="100" value="30">
+                <span id="moistureValue">30</span>%
+            </label>
+        </div>
+
+        <button id="scanBtn">ابدأ المسح 🔍</button>
+
+        <p id="status">جاهز للمسح...</p>
+
+        <!-- النتائج مع الاحتمالات -->
+        <div class="result-box" id="resultBox">
+            <h2>📊 النتائج المتوقعة</h2>
+            <ul id="resultList"></ul>
+        </div>
+
+        <!-- تفسير علمي -->
+        <div class="explain-box" id="explainBox">
+            <h3>🧪 التفسير العلمي</h3>
+            <p id="explainText">—</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
