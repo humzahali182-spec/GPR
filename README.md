@@ -9,7 +9,12 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
+## 👨‍💻 المطور
 
+**humzahali182-spec**
+
+- 📧 البريد الإلكتروني: [humzahali182@gmail.com](mailto:humzahali182@gmail.com)
+- 🐙 GitHub: [@humzahali182-spec](https://github.com/humzahali182-spec)
 ## ✨ المزايا
 
 ### 🧪 المحاكاة الفيزيائية
